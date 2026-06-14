@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: deskguard-backend
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: CORS_ORIGIN
+        value: https://deskguard.vercel.app
